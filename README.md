@@ -32,6 +32,8 @@ Based in Rawalpindi, Pakistan. Nine years in support and monitoring since 2015, 
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/hassanraza5013/
+- Gumroad store, GoHighLevel snapshot systems: https://ghlsnapshotworks.gumroad.com
+- All links: https://linktr.ee/ghlsnapshotworks
 - Email: rzahasan3@gmail.com
 
 Open to remote roles worldwide, and to Gulf roles with visa sponsorship in Saudi Arabia, Oman, Kuwait and Qatar. All shifts, including night shifts, are acceptable.
